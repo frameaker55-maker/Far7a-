@@ -1,0 +1,7 @@
+{
+  "name": "Far7a – فرحة PROO FOOD",
+  "description": "A Moroccan local fast & healthy food experience. Mobile-first, fun, and rewarding with AI-powered recommendations and gamified cultural elements.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
